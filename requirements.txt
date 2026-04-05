@@ -1,0 +1,5 @@
+# dorkgen has no mandatory runtime dependencies.
+# It uses Python standard library only (urllib, argparse, json, base64, re).
+#
+# Optional — for development / testing:
+# pytest>=7.0
